@@ -67,7 +67,7 @@ arkfd -F /home/eduardo/gdrive/Documents/report.pdf
 
 | Distribution | Supported Versions | Desktop Environments |
 | --- | --- | --- |
-| **Ubuntu** | 22.04, 24.04, 26.04 | GNOME, KDE Plasma, Cinnamon, XFCE, MATE |
+| **Ubuntu** | 24.04, 26.04 | GNOME, KDE Plasma, Cinnamon, XFCE, MATE |
 | **Linux Mint** | 21 – 22.1 | GNOME, KDE Plasma, Cinnamon, XFCE, MATE |
 | **Debian** | 12, 13 | GNOME, KDE Plasma, Cinnamon, XFCE, MATE |
 | **Fedora** | 44, 45 | GNOME, KDE Plasma |
@@ -75,14 +75,13 @@ arkfd -F /home/eduardo/gdrive/Documents/report.pdf
 | **Pop!_OS** | 22.04, 24.04 | COSMIC, GNOME, XFCE |
 | **Zorin OS** | 17 – 17.2 | COSMIC, GNOME, XFCE |
 | **Arch / Manjaro / EndeavourOS / CachyOS** | Current | KDE Plasma, GNOME, XFCE, Hyprland |
-| **Bazzite / SteamOS / NixOS** | Current | KDE Plasma, GNOME, XFCE, Hyprland |
 
 ### Server (Headless `arkfd`)
 
 | Distribution | Supported Versions |
 | --- | --- |
 | **Debian** | 12, 13 |
-| **Ubuntu** | 22.04, 24.04, 26.04 |
+| **Ubuntu** | 24.04, 26.04 |
 | **Rocky Linux** | 9.0 – 9.5 |
 
 ---
